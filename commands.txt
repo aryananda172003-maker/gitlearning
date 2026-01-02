@@ -3,4 +3,10 @@ configuration
 >git config --list[list all config details]
 >git config --global user.name "username"[adding a global user.name]
 >git config --global user.email "useremail@gmail.com"[adding a global user.email]
+command for inittiazing git respository:
+>git inittiazingcommand for adding all changes to staging area
+>git add -A
+command for adding staged files to local respository>git commit -m "commit message"
+command for listing all untracked files
+>git status
 
